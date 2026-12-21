@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="robots" content="noindex" />
+    <title>Page not found | Kinesis</title>
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <style>
+      @font-face { font-family: "DM Sans"; src: url(/assets/dm-sans-latin.woff2) format("woff2"); font-weight: 100 900; }
+      :root { color-scheme: light dark; --ink: #191821; --paper: #faf9fc; --muted: #615e6f; --accent: #6741d8; }
+      body { margin: 0; color: var(--ink); background: radial-gradient(ellipse at 70% 10%, #835df61a, transparent 55%),var(--paper); font: 16px/1.55 'DM Sans', sans-serif; }
+      main { min-height: 100svh; display:grid; place-content:center; text-align:center; padding: 24px; box-sizing:border-box; }
+      img { margin: 0 auto 3rem; }
+      strong { color:var(--accent); letter-spacing:.09em; font-weight:650; }
+      h1 { font-size:clamp(2rem,6vw,3.75rem); letter-spacing:-.055em; line-height:1.12; margin:12px 0; }
+      p { max-width:38ch; margin:0 auto; color:var(--muted); text-wrap:balance; }
+      nav { margin-top:30px; display:flex; gap:12px; flex-wrap:wrap; justify-content:center; }
+      a { padding:12px 20px; border-radius:12px; color:inherit; font-weight:600; font-size:15px; text-underline-offset:4px; }
+      a:first-child { background:var(--ink); color:var(--paper); text-decoration:none; }
+      a:hover { color:var(--accent); }
+      a:first-child:hover { background:var(--accent); color:white; }
+      a:focus-visible { outline:2px solid var(--accent); outline-offset:-3px; }
+      @media(prefers-color-scheme:dark) {
+        :root { --ink:#f6f4fc; --paper:#14131a; --muted:#bcb9c7; --accent:#ac98ff; }
+        img { filter:brightness(0) invert(1); }
+        a:first-child:hover { color:var(--paper); }
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <img src="/kinesis-logo.svg" width="148" height="32" alt="Kinesis" />
+      <strong>404</strong>
+      <h1>Page not found</h1>
+      <p>Check the address or open your workspace to find recordings saved in this browser.</p>
+      <nav aria-label="Kinesis">
+        <a href="/workspace/">Open workspace</a>
+        <a href="/">Go home</a>
+      </nav>
+    </main>
+  </body>
+</html>

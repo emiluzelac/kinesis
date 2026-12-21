@@ -1,0 +1,71 @@
+# Kinesis
+
+Kinesis is a browser-based video analysis tool for conversation coaching. It helps people review a recorded interview, presentation, or practice conversation. The report links changes in movement and speech to moments a reviewer can replay.
+
+[Visit Kinesis](https://kinesis-alpha.vercel.app/)
+
+## Getting started
+
+Use a recording you have permission to review. Open the workspace to import a video or record a camera session. No account is required. A continuous shot with clear audio and at least 30 seconds of a visible face gives Kinesis a better basis for comparing moments within the recording.
+
+Automatic read starts analysis after import. Turn it off in New session or Settings to choose a person before analysis. After analysis, open View report. Select View moment to check an observation against the source. Comparison can play two recordings side by side and offset their timing to align different camera angles.
+
+## Choosing one person
+
+On a standard upload, Automatic read follows one person when it detects exactly one clear, fully visible face occupying at least a quarter of the opening frame’s height. Other openings start in group mode.
+
+To focus on a speaker, choose Track one person, select their face in the opening frame, and choose Analyze selection. Use Change person to pick a different face or return to Track everyone. Run again keeps the current selection. A new analysis creates another review version.
+
+The selection applies to visual measurements. The soundtrack and transcript cover the recording as a whole. Kinesis cannot match a voice to a face. Tracking follows position and size. A detected cut, an ambiguous crossing, or a gap longer than two seconds ends the selection. Check the replay after any obstruction. A person appearing in the same place at the same scale can be confused with the person selected.
+
+## Understanding measurements
+
+Kinesis compares changes in expression, head motion, gestures, and speech with the speaker’s usual delivery in that recording. It can show speech intervals, pauses, pitch, and sound level. The report offers possible interpretations and follow-up questions. Replay the words and surrounding context before drawing conclusions.
+
+- For shoulders, “Not tracked” means the tracker did not accept a pair of shoulder points. “Unclear” means the pair did not yield a reliable angle.
+- For hands, “None tracked” means there were no accepted hand landmarks. Wrist height is a separate measurement.
+- Hand tracking time counts intervals with at least one tracked hand. Two hands in a frame count once. Older reviews can show wrist measurements alone. Analyze the recording again to measure hand tracking time.
+- A gap in tracking can hide movement. Missing measurements do not establish that someone stayed still.
+
+Kinesis is research software. Movement and voice cues cannot establish a person’s thoughts, intent, emotions, or truthfulness. A completed analysis does not guarantee accurate measurements.
+
+## Speech and transcripts
+
+For eligible English recordings up to 15 minutes with detected speech, Kinesis can generate a timed transcript on the device. The first use downloads model files from this site. Automatic transcripts can be turned off. Recordings with private practice attached skip automatic transcription.
+
+Use Check words and speakers to correct the text and indicate who spoke. When voices change within a line, split it before assigning speakers. The words and speaker labels help place coaching questions in context.
+
+## Supported recordings
+
+Kinesis accepts MP4, MOV, and WebM files up to 512 MiB. Playback and tracking depend on the browser and codecs. Automatic tracking requires WebCodecs, module workers, and OffscreenCanvas. Device memory and available browser storage can limit the size of a session.
+
+Full movement analysis supports up to 30 minutes and 54,000 frames, whichever comes first. At 60 frames per second the frame limit is reached after 15 minutes. Above either limit Kinesis can try an audio report. In a supported browser, Track from here creates a separate clip of up to 30 seconds for video analysis.
+
+## Privacy, storage, and sharing
+
+Kinesis processes video, audio, and transcripts on the device by default. An optional external facial analysis provider can receive face crops during an eligible manual analysis only after separate configuration and explicit authorization.
+
+Sessions are stored in the current browser profile at the site address used to create them. A session link does not transfer a video, notes, or a report to another device. Clearing site data can remove local work.
+
+Session review offers PDF and HTML reports. An export can contain a transcript, notes, or video stills. Review it before sharing. To move a workspace, export a metadata backup, keep the original recordings separately, and attach the matching originals after import. A metadata backup does not contain the original video files.
+
+## Illustrated guides
+
+Each guide includes instructions and full-size screenshots from sample recordings.
+
+- [Review your first video](https://kinesis-alpha.vercel.app/docs/)
+  - [Import and automatic analysis settings](https://kinesis-alpha.vercel.app/guide-images/import.jpg)
+- [Track one person](https://kinesis-alpha.vercel.app/docs/track-one-person/)
+  - [Select a face in a two-person recording](https://kinesis-alpha.vercel.app/guide-images/speakers.jpg)
+- [Read movement and voice](https://kinesis-alpha.vercel.app/docs/movement-and-voice/)
+  - [Player and timeline](https://kinesis-alpha.vercel.app/guide-images/movement.jpg)
+  - [Tracking time for each measurement](https://kinesis-alpha.vercel.app/guide-images/coverage.jpg)
+- [Check a coaching report](https://kinesis-alpha.vercel.app/docs/reports/)
+  - [Replay a passage and check the transcript](https://kinesis-alpha.vercel.app/guide-images/report.jpg)
+  - [Choose whether to include video stills in a PDF](https://kinesis-alpha.vercel.app/guide-images/pdf.jpg)
+- [Practice a conversation](https://kinesis-alpha.vercel.app/docs/practice/)
+  - [Set a private goal and a pause target](https://kinesis-alpha.vercel.app/guide-images/plan.jpg)
+- [Compare recordings](https://kinesis-alpha.vercel.app/docs/compare/)
+  - [Play two recordings side by side](https://kinesis-alpha.vercel.app/guide-images/compare.jpg)
+- [Privacy and backups](https://kinesis-alpha.vercel.app/docs/privacy/)
+  - [Back up or restore a workspace](https://kinesis-alpha.vercel.app/guide-images/backup.jpg)

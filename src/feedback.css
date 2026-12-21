@@ -1,0 +1,115 @@
+.confirm-dialog.glass {
+  max-width: 450px;
+  background: var(--card);
+  padding: clamp(20px, 4vw, 28px);
+  box-shadow: 0 24px 90px #08071d3d;
+}
+.confirm-heading,
+.confirm-buttons,
+.app-notice {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.confirm-heading > svg {
+  box-sizing: content-box;
+  padding: 10px;
+  flex: none;
+  border-radius: 14px;
+  background: color-mix(in oklab, var(--destructive) 10%, transparent);
+  color: var(--destructive);
+}
+.confirm-dialog .confirm-heading h2 {
+  font-size: var(--text-heading);
+  line-height: var(--leading-tight);
+  letter-spacing: -0.035em;
+}
+#confirm-description {
+  color: var(--sub);
+  font-size: var(--text-small);
+  line-height: var(--leading-body);
+  overflow-wrap: anywhere;
+}
+#confirm-description strong {
+  display: block;
+  color: var(--foreground);
+  font-weight: var(--weight-strong);
+  margin-bottom: 9px;
+}
+.confirm-buttons {
+  flex-wrap: wrap;
+  justify-content: end;
+  gap: 9px;
+}
+.confirm-buttons button {
+  min-height: 42px;
+}
+.app-notice {
+  position: fixed;
+  z-index: 41;
+  top: max(10px, env(safe-area-inset-top));
+  left: 50%;
+  transform: translateX(-50%);
+  width: max-content;
+  max-width: min(530px, 100vw - 24px);
+  padding: 9px 9px 9px 16px;
+  border-radius: 15px;
+  font-size: var(--text-small);
+  line-height: var(--leading-body);
+  background: var(--card);
+  border: 1px solid var(--line);
+  box-shadow:
+    0 6px 28px #120e2b20,
+    0 2px 5px #120e2b09;
+  overflow-wrap: anywhere;
+}
+.app-notice > span {
+  max-height: 24svh;
+  overflow: auto;
+}
+.app-notice > svg {
+  flex: none;
+  color: var(--violet);
+}
+.app-notice[data-tone='error'] > svg {
+  color: var(--destructive);
+}
+.app-notice[data-tone='success'] > svg {
+  color: var(--state-detected);
+}
+.app-notice button {
+  border-radius: 10px;
+  padding: 9px;
+  color: var(--sub);
+  margin-left: auto;
+}
+.app-notice button:hover {
+  background: var(--accent);
+  color: var(--foreground);
+}
+@media (max-width: 450px) {
+  .confirm-buttons {
+    flex-direction: column-reverse;
+  }
+  .confirm-buttons button {
+    width: 100%;
+  }
+  .app-notice {
+    top: auto;
+    bottom: max(12px, env(safe-area-inset-bottom));
+    font-size: var(--text-caption);
+  }
+}
+.field-feedback {
+  font-size: var(--text-caption);
+  color: var(--destructive);
+  font-weight: var(--weight-medium);
+  line-height: var(--leading-snug);
+}
+[role='dialog'] .glass form :is(label, p) {
+  font-size: var(--text-small);
+  line-height: var(--leading-body);
+}
+[role='dialog'] .glass form > .flex:last-child {
+  flex-wrap: wrap;
+}

@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://kinesis-alpha.vercel.app/sitemap.xml

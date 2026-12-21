@@ -1,0 +1,24 @@
+# Kinesis
+
+> Kinesis is a browser-based video analysis tool for conversation coaching. It helps people review changes in movement and speech, replay specific moments, and prepare follow-up questions.
+
+Kinesis processes recordings on the device by default. It is research software. A change in delivery can have many explanations and cannot establish intent, emotion, or truthfulness.
+
+## Product guide
+
+- [Full guide](https://kinesis-alpha.vercel.app/llms-full.txt) — Recording limits, speaker selection, transcripts, measurement gaps, and local storage.
+- [How Kinesis works](https://kinesis-alpha.vercel.app/#how-it-works) — From recording to coaching report.
+- [Sample report](https://kinesis-alpha.vercel.app/#sample-read) — An illustrative example with observations and a follow-up.
+- [What a report can tell you](https://kinesis-alpha.vercel.app/#limits-title) — How to interpret a change in delivery.
+- [Privacy](https://kinesis-alpha.vercel.app/#privacy) — Local processing and optional external analysis.
+- [Common questions](https://kinesis-alpha.vercel.app/#questions) — File formats, tracking, saved work, and comparison.
+
+## Illustrated guides
+
+- [Review your first video](https://kinesis-alpha.vercel.app/docs/)
+- [Track one person](https://kinesis-alpha.vercel.app/docs/track-one-person/)
+- [Read movement and voice](https://kinesis-alpha.vercel.app/docs/movement-and-voice/)
+- [Check a coaching report](https://kinesis-alpha.vercel.app/docs/reports/)
+- [Practice a conversation](https://kinesis-alpha.vercel.app/docs/practice/)
+- [Compare recordings](https://kinesis-alpha.vercel.app/docs/compare/)
+- [Privacy and backups](https://kinesis-alpha.vercel.app/docs/privacy/)

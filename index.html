@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" href="/favicon.svg?v=kinesis-profile" type="image/svg+xml" />
+    <meta name="theme-color" content="#0c0e20" />
+    <title>Kinesis | Video Analysis for Conversation Coaching</title>
+    <meta name="description" content="Review facial movements, gestures, and speech in your browser. Replay key moments, compare recordings, and download a conversation coaching report." />
+    <meta name="robots" content="max-image-preview:large" />
+    <link rel="canonical" href="https://kinesis-alpha.vercel.app/" />
+    <link rel="alternate" type="text/plain" href="/llms.txt" title="Kinesis product guide" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://kinesis-alpha.vercel.app/" />
+    <meta property="og:site_name" content="Kinesis" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Kinesis | Conversation Coaching" />
+    <meta property="og:description" content="See how a speaker’s delivery changes. Replay key moments and get questions to ask in your next conversation." />
+    <meta property="og:image" content="https://kinesis-alpha.vercel.app/kinesis-social.jpg" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Kinesis tracks a speaker’s face and hand during an interview. See more in every frame." />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Kinesis | Conversation Coaching" />
+    <meta name="twitter:description" content="See how a speaker’s delivery changes. Replay key moments and get questions to ask in your next conversation." />
+    <meta name="twitter:image" content="https://kinesis-alpha.vercel.app/kinesis-social.jpg" />
+    <meta name="twitter:image:alt" content="Kinesis tracks a speaker’s face and hand during an interview. See more in every frame." />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "@id": "https://kinesis-alpha.vercel.app/#software",
+        "name": "Kinesis",
+        "url": "https://kinesis-alpha.vercel.app/",
+        "image": "https://kinesis-alpha.vercel.app/kinesis-social.jpg",
+        "description": "Kinesis analyzes movement and speech in recorded conversations and creates a coaching report with moments to replay and follow-up questions.",
+        "applicationCategory": "EducationalApplication",
+        "operatingSystem": "Any",
+        "softwareRequirements": "A browser with WebCodecs, module workers, and OffscreenCanvas for video tracking",
+        "inLanguage": "en-US",
+        "isAccessibleForFree": true,
+        "featureList": [
+          "On-device video and audio analysis",
+          "Single-person movement tracking",
+          "Side-by-side recording comparison",
+          "Downloadable coaching reports"
+        ]
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/landing-client.tsx"></script>
+  </body>
+</html>
