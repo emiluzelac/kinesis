@@ -97,7 +97,7 @@ try {
     checkPublicSite(browser, 'http://127.0.0.1:' + server.httpServer.address().port));
   await check('Guide images open, zoom, pan and close in place with keyboard, mouse and touch', () =>
     checkGuideViewer(browser, 'http://127.0.0.1:' + server.httpServer.address().port));
-  for (const [width, height] of [[1440, 900], [820, 1180], [390, 844], [320, 568], [932, 430]]) {
+  for (const [width, height] of [[1440, 900], [820, 1180], [651, 960], [390, 844], [320, 568], [932, 430]]) {
     await check(`Landing image and workspace entry at ${width}px`, async () => {
       const landing = globalThis.page = await open({ viewport: { width, height }, reducedMotion: 'reduce' }, '/');
       const still = landing.locator('.cover-photo img');
@@ -110,6 +110,9 @@ try {
       const canvas = landing.locator('.cover-photo canvas');
       expect(await canvas.boundingBox()).toEqual(photo);
       await sound(landing, 'Landing ' + width);
+      const credit = landing.locator('footer .site-credit');
+      await expect(credit).toBeVisible();
+      expect(await credit.evaluate(el => el.offsetHeight <= Math.ceil(parseFloat(getComputedStyle(el).lineHeight)))).toBe(true);
       await expect(landing).toHaveTitle('Kinesis | Video Analysis for Conversation Coaching');
       await expect(landing.getByRole('link', { name: 'Icons by Icona' })).toHaveAttribute(
         'href', 'https://github.com/emiluzelac/icona',
