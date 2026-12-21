@@ -39,6 +39,7 @@ function DocsPage({ index }: { index: number }) {
         <meta name="description" content={current.intro} />
         <meta name="robots" content="max-image-preview:large" />
         <link rel="canonical" href={url} />
+        <link rel="license" href="/licenses/source.txt" />
         <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
         <link rel="stylesheet" href="/guides.css" />
         <script type="module" src="/guide-viewer.js" />

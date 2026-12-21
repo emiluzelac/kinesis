@@ -1,0 +1,24 @@
+Kinesis
+Copyright © 2026 Emil Uzelac and the Kinesis contributors
+
+Kinesis is distributed under the Mozilla Public License 2.0.
+Get the source code at https://github.com/emiluzelac/kinesis
+The license is included in mpl-2.0.txt and at https://mozilla.org/MPL/2.0/
+
+The original guide text is by Emil Uzelac and the Kinesis contributors.
+https://kinesis-alpha.vercel.app/docs/
+Creative Commons Attribution 4.0 International
+https://creativecommons.org/licenses/by/4.0/
+
+MediaBunny 1.66.7 is distributed under MPL 2.0. The unmodified source
+is in the src directory of the published package at
+https://registry.npmjs.org/mediabunny/-/mediabunny-1.66.7.tgz
+
+Google MediaPipe Face Landmarker, Hand Landmarker Full and Pose Landmarker
+Lite are served unmodified under Apache 2.0. See mediapipe-license.txt
+and mediapipe-notice.txt. See language-models.txt for the speech and
+passage matching models and icona.txt for the Solar icon attribution.
+
+Bundled dependencies retain the terms in bundled-dependencies.txt and
+the accompanying notices in this directory. Sources and model cards
+are listed at https://github.com/emiluzelac/kinesis/blob/main/THIRD_PARTY.md

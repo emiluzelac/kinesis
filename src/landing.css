@@ -429,6 +429,10 @@
   .landing {
     --gutter: 4vw;
   }
+  .landing-footer,
+  .landing-footer nav {
+    gap: 20px;
+  }
   .steps,
   .sample,
   .limits,

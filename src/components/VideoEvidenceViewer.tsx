@@ -41,7 +41,6 @@ import type {
   AnalysisCheckpoint,
   Asset,
   AssetGeometryTrack,
-  FrameGeometrySample,
   NormalizedBox,
   Observation,
 } from '../domain/schema';

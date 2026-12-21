@@ -34,7 +34,7 @@ test('movement appears at the time it happened', () => {
 
 test('missing people, failed frames, unresolved crossings and cuts are unknown, not still', () => {
   assert.ok(lane(clip(() => [])).every((v) => v === null));
-  assert.ok(lane(clip((i) => [person(0.5)]).map((s) => ({ ...s, sample_status: 'model_failure' as const }))).every((v) => v === null));
+  assert.ok(lane(clip(() => [person(0.5)]).map((s) => ({ ...s, sample_status: 'model_failure' as const }))).every((v) => v === null));
   assert.ok(lane(clip(() => [person(0.5, 'a', { association_status: 'crossing_unresolved' })])).every((v) => v === null));
   const cut = clip((i) => [person(i < 10 ? 0.2 : 0.8)]).map((s, i) => ({ ...s, shot_id: i < 10 ? 'one' : 'two' }));
   assert.ok(lane(cut).every((v) => v === null || v === 0));

@@ -252,6 +252,7 @@ export function LandingPage() {
         </div>
         <nav aria-label="Resources">
           <a href="/docs/">Docs</a>
+          <a href="https://github.com/emiluzelac/kinesis">Source</a>
           <a href="https://github.com/emiluzelac/icona">Icons by Icona</a>
         </nav>
         <a className={buttonVariants()} href={workspace}>

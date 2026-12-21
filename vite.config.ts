@@ -59,9 +59,14 @@ export default defineConfig(async ({ isPreview }): Promise<import('vite').UserCo
     plugins: [
       react(),
       {
-        name: 'mediapipe-notices',
+        name: 'distribution-notices',
         apply: 'build',
         generateBundle() {
+          this.emitFile({
+            type: 'asset',
+            fileName: 'licenses/mpl-2.0.txt',
+            source: fs.readFileSync(path.resolve(import.meta.dirname, 'LICENSE')),
+          });
           for (const name of ['LICENSE', 'NOTICE']) {
             const fileName = 'licenses/mediapipe-' + name.toLowerCase() + '.txt';
             const source = fs.readFileSync(path.resolve(import.meta.dirname, 'node_modules/@mediapipe/tasks-vision', name));

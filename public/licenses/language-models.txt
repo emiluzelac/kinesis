@@ -2,7 +2,10 @@ Kinesis serves unmodified model files from these snapshots for local inference.
 
 Whisper tiny.en timestamped, ONNX conversion by ONNX Community
 https://huggingface.co/onnx-community/whisper-tiny.en_timestamped/tree/aeaa13760958b03fac5062f457d317d3319c3168
-Original model and tokenizer by OpenAI. See the MIT license below.
+OpenAI publishes the code and model weights under MIT.
+https://github.com/openai/whisper#license
+The original model repository lists Apache 2.0. Both notices follow.
+https://huggingface.co/openai/whisper-tiny.en
 
 all-MiniLM-L6-v2, Sentence Transformers, ONNX conversion by Xenova
 https://huggingface.co/Xenova/all-MiniLM-L6-v2/tree/751bff37182d3f1213fa05d7196b954e230abad9

@@ -17,7 +17,7 @@ import { ThemeProvider } from './theme';
 import {
   Backdrop,
   Button,
-  Checkbox, Dialog, DialogPanel, DialogTitle,
+  Dialog, DialogPanel, DialogTitle,
 } from './components/ui';
 import { VideoEvidenceViewer } from './components/VideoEvidenceViewer';
 import { usePage, type Selection } from './components/Navigation';
@@ -57,7 +57,6 @@ import {
   buildEventReportRevision,
   buildSubjectReportRevision,
   deserializeWorkspaceBundle, serializeWorkspaceBundle,
-  getDictionaryEntry,
   refreshDependentReports,
 } from './domain/evidenceRules';
 import { formatIntervalUs, formatTimecodeUs } from './domain/timecode';
@@ -1004,9 +1003,6 @@ function KinesisAppShell() {
       );
       const nextRevNum = existingActive ? existingActive.revision + 1 : 1;
       const newLinkId = `link-${Date.now().toString(36)}`;
-      const subjAlias =
-        nextSubjects.find((s) => s.subject_id === targetSubjectId)?.alias ?? targetSubjectId;
-
       const updatedLinks = [
         ...prev.subject_links.map((l) =>
           l.track_id === payload.trackId && l.status === 'active'

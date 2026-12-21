@@ -1,3 +1,5 @@
+[![Kinesis — See more in every frame. A speaker in three moments with facial tracking points.](docs/kinesis-header.jpg)](https://kinesis-alpha.vercel.app/)
+
 # Kinesis
 
 *An [Emil Uzelac](https://github.com/emiluzelac) kinetoscope*
@@ -53,7 +55,7 @@ bun run preview
 
 The check runs TypeScript, unit tests, and a production build. Install Poppler for the PDF text extraction tests. They skip when `pdftotext` is unavailable.
 
-For browser checks, install Chromium with `bunx playwright install chromium` or set `CHROMIUM_EXECUTABLE_PATH`. Media tests use FFmpeg and either the macOS system voice or espeak-ng. Run the following from a completed build.
+For browser checks, install the Playwright browsers with `bunx playwright install chromium firefox webkit`. You can point Chromium at an existing installation with `CHROMIUM_EXECUTABLE_PATH`. Media tests use FFmpeg and either the macOS system voice or espeak-ng. Run the following from a completed build.
 
 ```sh
 bun run test:browser
@@ -73,6 +75,24 @@ The network checks observe the inference workers for a full reporting interval. 
 
 Serve `dist/` over HTTPS and preserve the response headers in [vercel.json](vercel.json), especially the worker policy. The landing page and [guides](src/guides.tsx) render to static HTML. Workspace routes use `noindex`. The site URLs in the page metadata, sitemap, and crawler files refer to the hosted Kinesis site. Update those URLs together for a different deployment.
 
-## Rights
+If you distribute a modified build, update the source link in [the distribution notice](public/licenses/source.txt) so visitors can obtain the source for your version.
 
-This repository does not grant an open-source license for the Kinesis application or its branding. Third-party components retain their own licenses. See [third-party notices](THIRD_PARTY.md).
+## Contributors
+
+[Emil Uzelac](https://github.com/emiluzelac) created and maintains Kinesis.
+
+See the [contributor credits](CONTRIBUTORS.md) and [contribution guide](CONTRIBUTING.md). To report a vulnerability privately, follow the [security policy](SECURITY.md).
+
+## License
+
+Copyright © 2026 Emil Uzelac and the Kinesis contributors.
+
+The Kinesis application, scripts, and tests are licensed under the [Mozilla Public License 2.0](LICENSE). This notice applies to the source files in this repository unless a file carries separate terms.
+
+> This Source Code Form is subject to the terms of the Mozilla Public
+> License, v. 2.0. If a copy of the MPL was not distributed with this
+> file, You can obtain one at https://mozilla.org/MPL/2.0/.
+
+The original documentation text, including this README and the published guides, is available under [CC BY 4.0](docs/CC-BY-4.0.txt). Credit [Emil Uzelac](https://github.com/emiluzelac) and the [Kinesis contributors](CONTRIBUTORS.md), link to the [source](https://github.com/emiluzelac/kinesis) and [license](https://creativecommons.org/licenses/by/4.0/), and identify any changes.
+
+The [brand policy](TRADEMARKS.md) covers the Kinesis name and artwork. Dependencies, model files, icons, and fonts retain their [own terms](THIRD_PARTY.md).

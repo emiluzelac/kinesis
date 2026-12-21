@@ -4,6 +4,7 @@ import { routes } from '../src/routes.ts';
 const home = 'https://kinesis-alpha.vercel.app/';
 
 async function checkCredit(page) {
+  await expect(page.locator('link[rel="license"]')).toHaveAttribute('href', '/licenses/source.txt');
   const footer = page.getByRole('contentinfo');
   await expect(footer.getByText('An Emil Uzelac kinetoscope', { exact: true })).toBeVisible();
   await expect(footer.getByRole('link', { name: 'Emil Uzelac', exact: true }))
@@ -73,6 +74,10 @@ export async function checkPublicSite(browser, origin) {
     await expect(page.locator('header a[href="/docs/"]')).toBeVisible();
     await expect(page.locator('footer a[href="/docs/"]')).toBeVisible();
     await checkCredit(page);
+    const repo = 'https://github.com/emiluzelac/kinesis';
+    await expect(page.locator('footer').getByRole('link', { name: 'Source', exact: true })).toHaveAttribute('href', repo);
+    expect(await (await get('/licenses/source.txt')).text()).toContain(repo);
+    expect(await (await get('/licenses/mpl-2.0.txt')).text()).toContain('Mozilla Public License Version 2.0');
     const guide = await (await get('/llms.txt')).text();
     expect(guide).toContain(home + 'llms-full.txt');
     for (const [, id] of guide.matchAll(/\/#([\w-]+)\)/g)) await expect(page.locator('#' + id)).toHaveCount(1);

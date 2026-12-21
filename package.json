@@ -1,6 +1,10 @@
 {
   "name": "kinesis",
   "private": true,
+  "author": "Emil Uzelac (https://github.com/emiluzelac)",
+  "license": "MPL-2.0",
+  "repository": "github:emiluzelac/kinesis",
+  "homepage": "https://kinesis-alpha.vercel.app/",
   "version": "0.1.0",
   "type": "module",
   "scripts": {
