@@ -397,8 +397,23 @@
   padding-block: 36px;
   font-size: var(--text-small);
 }
-.landing-footer .wordmark {
+.footer-brand {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 8px;
   margin-right: auto;
+}
+.site-credit {
+  color: var(--muted-foreground);
+}
+.site-credit a {
+  font-weight: var(--weight-medium);
+  text-decoration: underline;
+  text-underline-offset: 0.2em;
+}
+.site-credit a:hover {
+  color: var(--foreground);
 }
 .landing-footer nav {
   display: flex;
@@ -488,15 +503,22 @@
   }
   .landing-footer {
     flex-wrap: wrap;
-    gap: 18px 12px;
+    gap: 12px;
   }
+  .footer-brand {
+    display: contents;
+  }
+  .landing-footer .wordmark {
+    margin-right: auto;
+  }
+  .site-credit,
   .landing-footer nav {
     order: 1;
     flex-basis: 100%;
   }
 }
 @media (max-width: 370px) {
-  .cover-header .wordmark img { width: 94px; }
+  .wordmark img { width: 94px; }
   .workspace-link svg {
     display: none;
   }

@@ -1,5 +1,7 @@
 # Kinesis
 
+*An [Emil Uzelac](https://github.com/emiluzelac) kinetoscope*
+
 Kinesis helps you review a recorded conversation. Replay a pause, check a quote against the audio, and save a note about what to try next time. Video analysis and English transcription run in your browser by default.
 
 [Open Kinesis](https://kinesis-alpha.vercel.app/) · [Illustrated guides](https://kinesis-alpha.vercel.app/docs/) · [Track one person](https://kinesis-alpha.vercel.app/docs/track-one-person/)

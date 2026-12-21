@@ -4,6 +4,7 @@ import {
   CloseLinear, MagnifierZoomInLinear, MagnifierZoomOutLinear, MaximizeLinear,
 } from '@emiluzelac/icona';
 import { guides } from '../src/guides';
+import { SiteCredit } from '../src/components/SiteCredit';
 
 const origin = 'https://kinesis-alpha.vercel.app';
 const cover = origin + '/kinesis-social.jpg';
@@ -105,7 +106,11 @@ function DocsPage({ index }: { index: number }) {
           <aside className="contents">{contents}</aside>
         </div>
         <footer className="wrap">
-          <p>Examples use generated portraits and sample recordings.</p><a href="#top">Back to top ↑</a>
+          <div>
+            <SiteCredit />
+            <p>Examples use generated portraits and sample recordings.</p>
+          </div>
+          <a href="#top">Back to top ↑</a>
         </footer>
         <dialog className="viewer" aria-labelledby="image-title">
           <div className="viewer-tools">

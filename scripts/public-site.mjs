@@ -3,6 +3,13 @@ import { routes } from '../src/routes.ts';
 
 const home = 'https://kinesis-alpha.vercel.app/';
 
+async function checkCredit(page) {
+  const footer = page.getByRole('contentinfo');
+  await expect(footer.getByText('An Emil Uzelac kinetoscope', { exact: true })).toBeVisible();
+  await expect(footer.getByRole('link', { name: 'Emil Uzelac', exact: true }))
+    .toHaveAttribute('href', 'https://github.com/emiluzelac');
+}
+
 // Run against either the production preview or a deployed origin. Fetch public URLs only.
 export async function checkPublicSite(browser, origin) {
   const context = await browser.newContext({ baseURL: origin, javaScriptEnabled: false });
@@ -65,6 +72,7 @@ export async function checkPublicSite(browser, origin) {
     expect(entries.map(e => e.url)).toEqual([home, ...paths.map(path => new URL(path, home).href)]);
     await expect(page.locator('header a[href="/docs/"]')).toBeVisible();
     await expect(page.locator('footer a[href="/docs/"]')).toBeVisible();
+    await checkCredit(page);
     const guide = await (await get('/llms.txt')).text();
     expect(guide).toContain(home + 'llms-full.txt');
     for (const [, id] of guide.matchAll(/\/#([\w-]+)\)/g)) await expect(page.locator('#' + id)).toHaveCount(1);
@@ -74,6 +82,7 @@ export async function checkPublicSite(browser, origin) {
       const path = new URL(url).pathname;
       const article = await page.goto(path);
       expect(article.status(), path).toBe(200);
+      await checkCredit(page);
       expect(article.headers()['x-robots-tag'] ?? '').not.toMatch(/noindex/i);
       await expect(page.locator('link[rel="canonical"]')).toHaveAttribute('href', url);
       expect(await meta('robots')).not.toMatch(/noindex/i);

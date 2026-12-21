@@ -1,5 +1,6 @@
 import { AddLinear, ArrowDownLinear, ArrowRightLinear, ArrowRightUpLinear, ShieldCheckLinear } from '@emiluzelac/icona';
 import { TrackingStill } from './components/TrackingStill';
+import { SiteCredit } from './components/SiteCredit';
 import { initialLayers } from './components/trackingInk';
 import interview from './components/interview.json';
 import { buttonVariants } from './components/ui';
@@ -245,7 +246,10 @@ export function LandingPage() {
         </section>
       </main>
       <footer className="landing-footer">
-        <Wordmark />
+        <div className="footer-brand">
+          <Wordmark />
+          <SiteCredit />
+        </div>
         <nav aria-label="Resources">
           <a href="/docs/">Docs</a>
           <a href="https://github.com/emiluzelac/icona">Icons by Icona</a>
