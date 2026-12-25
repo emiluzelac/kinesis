@@ -56,5 +56,9 @@
     "typescript": "^7.0.2",
     "vite": "^8.3.0"
   },
-  "description": "Review video, speech, and movement locally in your browser."
+  "description": "Review video, speech, and movement locally in your browser.",
+  "overrides": {
+    "sharp": "^0.35.5",
+    "tar": "^8.0.0"
+  }
 }
